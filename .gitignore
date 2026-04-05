@@ -1,0 +1,10 @@
+data/
+__pycache__/
+.ipynb_checkpoints/
+*.pth
+*.pt
+!cmnist/*.pt
+.DS_Store
+report/
+math_solutions.pdf
+*.pdf
